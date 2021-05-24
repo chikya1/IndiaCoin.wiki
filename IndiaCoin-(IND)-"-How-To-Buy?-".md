@@ -3,7 +3,7 @@ STEPS >>
 1. Get MetaMask Wallet - Download here - https://metamask.io/
 > 1. Add Binance Smart Chain (BSC) to your MetaMask Wallet - visit - https://academy.binance.com/en/articles/connecting-metamask-to-binance-smart-chain
 
-2. BNB Tokens
+2. Get BNB Tokens
 > 1. BNB is a Binance Crypto Currency - download Binance Wallet from App Store (search Binance Wallet)
 > 2. Buy BNB tokens, on Binance Wallet, you can even buy them with INR or exchange them with any other crypto currency that wallet permits
 > 3. Transfer your BNB to MetaMask Wallet
