@@ -1,4 +1,4 @@
-STEPS >>
+Getting Started
 
 1. Get MetaMask Wallet - Download here - https://metamask.io/
 > Add Binance Smart Chain (BSC) to your MetaMask Wallet - visit - https://academy.binance.com/en/articles/connecting-metamask-to-binance-smart-chain
