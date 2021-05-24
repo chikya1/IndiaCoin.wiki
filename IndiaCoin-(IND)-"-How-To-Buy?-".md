@@ -5,8 +5,8 @@ STEPS >>
 
 2. BNB Tokens
 > 1. BNB is a Binance Crypto Currency - download Binance Wallet from App Store (search Binance Wallet)
-> 2. Buy BNB tokens, on Binance Wallet you can even buy them with INR or exchange them with any other crypto currency that wallet permits
-> 3. Transfer your BMB to MetaMask Wallet
+> 2. Buy BNB tokens, on Binance Wallet, you can even buy them with INR or exchange them with any other crypto currency that wallet permits
+> 3. Transfer your BNB to MetaMask Wallet
 
 3. Go to PancakeSwap - visit - https://pancakeswap.finance/
 > 1. Connect your MetaMask wallet by clicking CONNECT button on the top right corner and then selecting MetaMask in the options (PancakeSwap will automatically connect to the MetaMask if you are logged inn)
