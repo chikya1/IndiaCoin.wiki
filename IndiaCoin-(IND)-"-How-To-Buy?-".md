@@ -14,3 +14,10 @@ STEPS >>
 3. 3. Exchange your Binance Tokens (BNB) to IndiaCoin (IND)
 
 4. Once you complete the transaction, IndiaCoin (IND) will be automatically added to your MetaMask wallet
+
+Remember,
+>> Only 10,000 tokens are minted
+>> Only 5,000 tokens are available in the open market from
+>> 20% of the supply is reserved for the Government of India if they choose to accept at a certain valuation. If they refuse, 20% or 2,000 tokens will be burned
+
+DHANNYAVAAD :-)
