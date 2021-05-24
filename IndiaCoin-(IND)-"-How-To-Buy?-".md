@@ -1,7 +1,7 @@
 STEPS >>
 
 1. MetaMask Wallet - Download here - https://metamask.io/
-1. 1. Add Binance Smart Chain (BSC) to your MetaMask Wallet - visit - https://academy.binance.com/en/articles/connecting-metamask-to-binance-smart-chain
+> 1. Add Binance Smart Chain (BSC) to your MetaMask Wallet - visit - https://academy.binance.com/en/articles/connecting-metamask-to-binance-smart-chain
 
 2. BNB Tokens
 > 1. BNB is a Binance Crypto Currency - download Binance Wallet from App Store (search Binance Wallet)
