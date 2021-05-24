@@ -20,4 +20,7 @@ Things which are IMPORTANT to know about IndiaCoin (IND)
 >> 2. Only 5,000 tokens are available in the open market from
 >> 3. 20% of the supply is reserved for the Government of India if they choose to accept at a certain valuation. If they refuse, 20% or 2,000 tokens will be burned
 
+Find out more about IndiaCoin
+> https://github.com/chikya1/IndiaCoin/wiki/IndiaCoin-Details
+
 DHANNYAVAAD :-)
