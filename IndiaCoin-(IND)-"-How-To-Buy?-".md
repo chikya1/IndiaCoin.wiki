@@ -1,7 +1,7 @@
 STEPS >>
 
 1. Get MetaMask Wallet - Download here - https://metamask.io/
-> 1. Add Binance Smart Chain (BSC) to your MetaMask Wallet - visit - https://academy.binance.com/en/articles/connecting-metamask-to-binance-smart-chain
+> Add Binance Smart Chain (BSC) to your MetaMask Wallet - visit - https://academy.binance.com/en/articles/connecting-metamask-to-binance-smart-chain
 
 2. Get BNB Tokens
 > 1. BNB is a Binance Crypto Currency - download Binance Wallet from App Store (search Binance Wallet)
@@ -15,7 +15,7 @@ STEPS >>
 
 4. Once you complete the transaction, IndiaCoin (IND) will be automatically added to your MetaMask wallet
 
-Important Points to Know about IndiaCoin,
+Things which are IMPORTANT to know about IndiaCoin (IND)
 >> 1. Only 10,000 tokens are minted
 >> 2. Only 5,000 tokens are available in the open market from
 >> 3. 20% of the supply is reserved for the Government of India if they choose to accept at a certain valuation. If they refuse, 20% or 2,000 tokens will be burned
