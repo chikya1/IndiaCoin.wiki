@@ -23,8 +23,6 @@ Getting Started
 
 4. Once you complete the transaction, IndiaCoin (IND) will be automatically added to your MetaMask/Binance wallet
 
-***
-
 If you are still not able to buy, you can provide Liquidity to the coin.
 Know more about Liquidity:
 https://github.com/chikya1/IndiaCoin/wiki/Providing-LIQUIDITY-To-IndiaCoin-(IND)
