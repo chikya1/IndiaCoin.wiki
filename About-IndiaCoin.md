@@ -1,7 +1,16 @@
 Welcome to the IndiaCoin wiki!
 
+IndiaCoin (IND) is an aspirational project. The thought process behind it, was to show that, anyone can make crypto currency and also to increase awareness of BlockChain and Crypto field in India. Hi, I am the founder of IndiaCoin. I am not a coder, learned everything about Cryptos & BlockChain from articles and YouTube, and also by following people like "[Vitalik](https://en.wikipedia.org/wiki/Vitalik_Buterin)".
+
+I would like to create a pool of Cryptographers and would also like India/Indians to start investing in BlockChain Technology Research and focus on `How this tech can be used in our day to day life?`
+
+For this purpose, I am announcing that, if this coin starts getting popular, I am reserving 20% of the total supply for the Government of India, if they choose to accept. Also, with the profits I receive from IndiaCoin, I will invest them in BlockChain research projects in our country.
+
 Contract Address
 > 0x1f9679d257c429e5b2e1c5190dc8f9882c0d54f2
+
+Track IndiaCoin (IND) on BSCScan
+> https://bscscan.com/address/0x1f9679d257c429e5b2e1c5190dc8f9882c0d54f2
 
 Total Supply: 10,000
 BEP-20 Coin
@@ -12,9 +21,3 @@ How To Buy
 
 Track IndiaCoin on Poocoin
 > https://poocoin.app/tokens/0x1f9679d257c429e5b2e1c5190dc8f9882c0d54f2
-
-Contract Code Imported from:
-https://github.com/OpenZeppelin/openzeppelin-contracts/blob/master/contracts/token/ERC20/ERC20.sol
-
-PROMISS TO ALL
-The day IndiaCoin's market valuation reaches $20 Billion, 20% of the entire supply will be handed over to the Government of India.
