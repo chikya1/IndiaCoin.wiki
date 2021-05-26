@@ -26,7 +26,7 @@ Getting Started
 
 If you are still not able to buy, you can provide Liquidity to the coin.
 Know more about Liquidity:
-> https://github.com/chikya1/IndiaCoin/wiki/Providing-LIQUIDITY-To-IndiaCoin-(IND)
+> https://github.com/chikya1/IndiaCoin/wiki/Providing-LIQUIDITY-To-IndiaCoin
 
 Things which are IMPORTANT to know about IndiaCoin (IND)
 >> 1. Only 10,000 tokens are minted
